@@ -2,6 +2,28 @@
 
 A beautiful, responsive APK downloading webpage built with pure HTML, CSS, and JavaScript. Features a clean, trustable design with smooth animations and modern UI/UX.
 
+## 🎯 Quick Start
+
+### Preview Locally (Test Now)
+```bash
+# Run this command in the project folder
+./preview.sh          # Mac/Linux
+preview.bat           # Windows
+
+# Or manually
+python3 -m http.server 8000
+```
+Then open: `http://localhost:8000/`
+
+### Deploy Online (2 Minutes)
+1. Go to [Netlify.com](https://www.netlify.com/)
+2. Drag your project folder
+3. Done! ✅
+
+**📖 Full Guide:** See [HOW-TO-PREVIEW-AND-HOST.md](HOW-TO-PREVIEW-AND-HOST.md)
+
+---
+
 ## 🚀 Features
 
 ### Homepage
